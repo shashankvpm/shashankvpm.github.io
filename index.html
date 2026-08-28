@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Shashank V — Product Manager portfolio">
+  <title>Shashank V — Product Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow"></div>
+  <nav class="nav">
+    <a class="brand" href="#top">SV<span>·</span>PM</a>
+    <div class="navlinks">
+      <a href="#work">Work</a><a href="#lab">PM Lab</a><a href="#thinking">How I Think</a><a href="#contact">Contact</a>
+    </div>
+    <a class="nav-cta" href="#contact">Let's talk ↗</a>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span> PRODUCT MANAGER · 0→1 · AI · SCALE</div>
+        <h1>I turn messy problems into <em>products that create impact.</em></h1>
+        <p>Startup ownership + Amazon-scale execution + AI product thinking. I enjoy finding the real problem, making the trade-offs, and shipping useful solutions.</p>
+        <div class="actions">
+          <a class="btn primary" href="#work">Explore my work <span>→</span></a>
+          <a class="btn" href="resume/Shashank-Resume.pdf" target="_blank">View resume ↗</a>
+        </div>
+        <div class="hero-tags"><span>🧭 Discovery</span><span>🎯 Prioritization</span><span>🤖 AI</span><span>📊 Product analytics</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="floating-card card-one">🎯<b>Problem first</b><small>Validate before building</small></div>
+        <div class="floating-card card-two">📈<b>Outcome driven</b><small>Measure what changed</small></div>
+        <div class="profile-orb"><div class="initials">SV</div><span>PRODUCT<br>THINKING</span></div>
+        <div class="spark s1">✦</div><div class="spark s2">✧</div><div class="spark s3">•</div>
+      </div>
+    </section>
+
+    <section class="dashboard section">
+      <div class="section-kicker">01 / IMPACT DASHBOARD</div>
+      <div class="metrics">
+        <button class="metric" data-modal="users"><strong data-count="200000" data-suffix="+">0</strong><span>Users impacted</span></button>
+        <button class="metric" data-modal="programs"><strong data-count="14" data-suffix="+">0</strong><span>Programs managed</span></button>
+        <button class="metric" data-modal="ai"><strong data-count="1">0</strong><span>AI product</span></button>
+        <button class="metric" data-modal="clients"><strong data-count="10" data-suffix="+">0</strong><span>B2B clients</span></button>
+      </div>
+      <p class="micro">Click any metric to see the context behind it. Replace any figure with your verified number before publishing.</p>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-head reveal"><div><div class="section-kicker">02 / SELECTED WORK</div><h2>Three problems. Three different PM muscles.</h2></div><p>Explore the decisions, not just the deliverables.</p></div>
+      <div class="work-grid">
+        <article class="work-card purple reveal" data-case="amazon">
+          <div class="work-top"><span>AMAZON</span><span>↗</span></div>
+          <h3>Scaling rewards & campaign operations</h3>
+          <p>Turning operational complexity into structured workflows across rewards, cashback, advertising and merchandising.</p>
+          <div class="tags"><span>Scale</span><span>Product Ops</span><span>Cross-functional</span></div>
+          <button>Open case study →</button>
+        </article>
+        <article class="work-card green reveal" data-case="druooz">
+          <div class="work-top"><span>DRUOOZ</span><span>↗</span></div>
+          <h3>From customer pain → B2B product</h3>
+          <p>A 0→1 journey shaped by field discovery, customer conversations, client onboarding and business outcomes.</p>
+          <div class="tags"><span>0→1</span><span>B2B</span><span>Discovery</span></div>
+          <button>Open case study →</button>
+        </article>
+        <article class="work-card orange reveal" data-case="myra">
+          <div class="work-top"><span>MYRA</span><span>↗</span></div>
+          <h3>AI agent for cashback campaign queries</h3>
+          <p>Exploring how an AI assistant can reduce repetitive campaign questions and improve information access.</p>
+          <div class="tags"><span>AI</span><span>LLM</span><span>Automation</span></div>
+          <button>Open case study →</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="thinking" class="section process-section">
+      <div class="section-head reveal"><div><div class="section-kicker">03 / HOW I THINK</div><h2>My PM loop</h2></div><p>Click a stage. The portfolio changes with your decision.</p></div>
+      <div class="process" id="process">
+        <button class="process-step active" data-step="discover"><span>01</span><b>🔍 Discover</b></button>
+        <button class="process-step" data-step="define"><span>02</span><b>🧠 Define</b></button>
+        <button class="process-step" data-step="prioritize"><span>03</span><b>🎯 Prioritize</b></button>
+        <button class="process-step" data-step="build"><span>04</span><b>⚙️ Build</b></button>
+        <button class="process-step" data-step="measure"><span>05</span><b>📊 Measure</b></button>
+        <button class="process-step" data-step="iterate"><span>06</span><b>🔄 Iterate</b></button>
+      </div>
+      <div class="process-detail" id="processDetail"></div>
+    </section>
+
+    <section id="lab" class="section">
+      <div class="section-head reveal"><div><div class="section-kicker">04 / PM DECISION LAB</div><h2>Don't take my word for it. Test my thinking.</h2></div></div>
+      <div class="challenge reveal">
+        <div class="challenge-head"><span>CASE #01 · CASHBACK</span><span id="score">0 / 1</span></div>
+        <h3>Cashback complaints suddenly increase by 30%. What do you investigate first?</h3>
+        <div class="choices">
+          <button class="choice" data-correct="false">A — Launch a new cashback UI</button>
+          <button class="choice" data-correct="true">B — Investigate where the funnel is breaking</button>
+          <button class="choice" data-correct="false">C — Increase the cashback amount</button>
+        </div>
+        <div class="feedback" id="feedback">Choose an option to see the reasoning.</div>
+      </div>
+    </section>
+
+    <section class="section myra-section">
+      <div class="section-head reveal"><div><div class="section-kicker">05 / MYRA INTERACTIVE</div><h2>Ask the AI product.</h2></div><p>A lightweight simulation—not a production AI backend.</p></div>
+      <div class="myra">
+        <div class="myra-chat">
+          <div class="chat-title"><span class="ai-dot">✦</span><div><b>Myra</b><small>Campaign assistant</small></div></div>
+          <div class="chat-body" id="chatBody"><div class="bubble ai">Hi — ask me about a cashback campaign.</div></div>
+          <div class="quick">
+            <button data-question="eligible">Which campaign is eligible?</button>
+            <button data-question="failed">Why didn't cashback apply?</button>
+            <button data-question="active">Which offer is active?</button>
+          </div>
+        </div>
+        <div class="myra-context">
+          <span class="tag big">AI · PRODUCT</span>
+          <h3>Problem → opportunity → workflow</h3>
+          <p>Repeated campaign queries can create manual dependency. The product opportunity is to make trusted campaign information easier to retrieve, explain and act on.</p>
+          <div class="mini-flow"><span>Query</span><i>→</i><span>Retrieve</span><i>→</i><span>Explain</span><i>→</i><span>Act</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section proof">
+      <div class="section-kicker">06 / PROOF WALL</div>
+      <div class="proof-grid">
+        <div><b>2L+</b><span>Users impacted</span></div><div><b>14+</b><span>Programs</span></div><div><b>10+</b><span>B2B clients</span></div><div><b>₹2L</b><span>Initial revenue*</span></div>
+      </div>
+      <p class="micro">*Use only numbers you can substantiate in an interview.</p>
+    </section>
+
+    <section class="section about">
+      <div class="about-box reveal">
+        <div><div class="section-kicker">07 / WHAT I BRING</div><h2>Startup ownership. Amazon scale. AI curiosity.</h2></div>
+        <div class="about-list">
+          <div><span>01</span><b>Customer obsession</b><p>Start from user pain and evidence.</p></div>
+          <div><span>02</span><b>0→1 ownership</b><p>Bring structure to ambiguous problems.</p></div>
+          <div><span>03</span><b>Scale mindset</b><p>Think about operational reliability and cross-functional execution.</p></div>
+          <div><span>04</span><b>AI-native thinking</b><p>Look for meaningful opportunities to augment workflows.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="contact-inner reveal">
+        <div class="section-kicker">08 / LET'S CONNECT</div>
+        <h2>Let's build something<br><em>impactful.</em> 🚀</h2>
+        <p>I'm exploring Product Manager / APM opportunities where I can own meaningful problems end-to-end.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:vshashank196@gmail.com">Email me →</a>
+          <a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn" href="resume/Shashank-Resume.pdf" target="_blank">Resume ↓</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal"><div class="modal-panel"><button class="close" id="close">×</button><div id="modalContent"></div></div></div>
+  <footer>© <span id="year"></span> Shashank V · Built as a product, not a slideshow.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
